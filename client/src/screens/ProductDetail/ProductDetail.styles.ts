@@ -1,0 +1,248 @@
+import { StyleSheet } from "react-native";
+
+export const ProductDetailStyles = StyleSheet.create({
+  container: {
+    flex: 1,
+    backgroundColor: '#FFFFFF',
+  },
+  centerContainer: {
+    flex: 1,
+    justifyContent: 'center',
+    alignItems: 'center',
+    padding: 20,
+  },
+  header: {
+    flexDirection: 'row',
+    justifyContent: 'space-between',
+    alignItems: 'center',
+    paddingHorizontal: 16,
+    paddingVertical: 12,
+    borderBottomWidth: 1,
+    borderBottomColor: '#EDF2F7',
+  },
+  headerTitle: {
+    fontSize: 18,
+    fontWeight: 'bold',
+    color: '#1A202C',
+  },
+  iconBtn: {
+    padding: 4,
+  },
+  image: {
+    width: '100%',
+    height: 320,
+    backgroundColor: '#EDF2F7',
+  },
+  infoContainer: {
+    padding: 16,
+    paddingBottom: 32,
+  },
+  name: {
+    fontSize: 22,
+    fontWeight: 'bold',
+    color: '#1A202C',
+    marginBottom: 8,
+  },
+  priceRatingRow: {
+    flexDirection: 'row',
+    justifyContent: 'space-between',
+    alignItems: 'center',
+    marginBottom: 20,
+  },
+  price: {
+    fontSize: 20,
+    fontWeight: 'bold',
+    color: '#2563EB',
+  },
+  ratingSummaryBadge: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    backgroundColor: '#FEF3C7',
+    paddingHorizontal: 10,
+    paddingVertical: 4,
+    borderRadius: 12,
+    gap: 4,
+  },
+  ratingSummaryText: {
+    fontSize: 13,
+    fontWeight: '600',
+    color: '#B45309',
+  },
+  sectionTitle: {
+    fontSize: 16,
+    fontWeight: '600',
+    color: '#2D3748',
+    marginBottom: 10,
+  },
+  sizeRow: {
+    flexDirection: 'row',
+    gap: 12,
+    marginBottom: 24,
+  },
+  sizeBox: {
+    width: 50,
+    height: 44,
+    borderRadius: 8,
+    borderWidth: 1,
+    borderColor: '#CBD5E0',
+    justifyContent: 'center',
+    alignItems: 'center',
+    backgroundColor: '#FFFFFF',
+  },
+  sizeBoxActive: {
+    backgroundColor: '#2563EB',
+    borderColor: '#2563EB',
+  },
+  sizeText: {
+    fontSize: 16,
+    fontWeight: '600',
+    color: '#4A5568',
+  },
+  sizeTextActive: {
+    color: '#FFFFFF',
+  },
+  description: {
+    fontSize: 15,
+    lineHeight: 22,
+    color: '#4A5568',
+  },
+  divider: {
+    height: 1,
+    backgroundColor: '#E2E8F0',
+    marginVertical: 24,
+  },
+  /* --- STYLES CHO PHẦN REVIEW --- */
+  reviewHeaderTitle: {
+    fontSize: 18,
+    fontWeight: 'bold',
+    color: '#1A202C',
+    marginBottom: 14,
+  },
+  reviewForm: {
+    backgroundColor: '#F7FAFC',
+    padding: 14,
+    borderRadius: 12,
+    borderWidth: 1,
+    borderColor: '#E2E8F0',
+    marginBottom: 20,
+  },
+  formLabel: {
+    fontSize: 14,
+    fontWeight: '600',
+    color: '#2D3748',
+    marginBottom: 8,
+  },
+  ratingPickerRow: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 10,
+    marginBottom: 12,
+  },
+  ratingPickerText: {
+    fontSize: 14,
+    color: '#4A5568',
+  },
+  starsRow: {
+    flexDirection: 'row',
+    gap: 4,
+  },
+  reviewInput: {
+    backgroundColor: '#FFFFFF',
+    borderWidth: 1,
+    borderColor: '#CBD5E0',
+    borderRadius: 8,
+    paddingHorizontal: 12,
+    paddingVertical: 10,
+    fontSize: 14,
+    color: '#1A202C',
+    marginBottom: 10,
+  },
+  reviewTextArea: {
+    height: 70,
+    textAlignVertical: 'top',
+  },
+  submitReviewBtn: {
+    backgroundColor: '#2563EB',
+    paddingVertical: 10,
+    borderRadius: 8,
+    alignItems: 'center',
+  },
+  submitReviewText: {
+    color: '#FFFFFF',
+    fontSize: 14,
+    fontWeight: '600',
+  },
+  emptyReviewText: {
+    fontSize: 14,
+    color: '#718096',
+    fontStyle: 'italic',
+    textAlign: 'center',
+    marginVertical: 12,
+  },
+  reviewList: {
+    gap: 12,
+  },
+  reviewCard: {
+    backgroundColor: '#F7FAFC',
+    padding: 12,
+    borderRadius: 10,
+    borderWidth: 1,
+    borderColor: '#EDF2F7',
+  },
+  reviewCardHeader: {
+    flexDirection: 'row',
+    justifyContent: 'space-between',
+    alignItems: 'center',
+    marginBottom: 4,
+  },
+  reviewerName: {
+    fontSize: 14,
+    fontWeight: 'bold',
+    color: '#1A202C',
+  },
+    reviewDate: {
+    fontSize: 12,
+    color: '#A0AEC0',
+  },
+  reviewComment: {
+    fontSize: 14,
+    color: '#4A5568',
+    marginTop: 6,
+    lineHeight: 20,
+  },
+  footer: {
+    padding: 16,
+    borderTopWidth: 1,
+    borderTopColor: '#EDF2F7',
+    backgroundColor: '#FFFFFF',
+  },
+  addToCartBtn: {
+    backgroundColor: '#2563EB',
+    flexDirection: 'row',
+    justifyContent: 'center',
+    alignItems: 'center',
+    paddingVertical: 14,
+    borderRadius: 10,
+    gap: 8,
+  },
+  addToCartText: {
+    color: '#FFFFFF',
+    fontSize: 16,
+    fontWeight: 'bold',
+  },
+  errorText: {
+    fontSize: 16,
+    color: '#718096',
+    marginBottom: 16,
+  },
+  backBtn: {
+    backgroundColor: '#2563EB',
+    paddingHorizontal: 20,
+    paddingVertical: 10,
+    borderRadius: 8,
+  },
+  backBtnText: {
+    color: '#FFFFFF',
+    fontWeight: '600',
+  },
+});
