@@ -32,10 +32,12 @@ import { join } from 'path';
         database: configService.get<string>('DB_NAME'),
         autoLoadEntities: true,
         synchronize: true,
-        ssl: {
-          minVersion: 'TLSv1.2',
-          rejectUnauthorized: true,
-        },
+        ssl: process.env.DB_HOST && process.env.DB_HOST !== 'localhost'
+          ? {
+              minVersion: 'TLSv1.2',
+              rejectUnauthorized: false,
+            }
+          : false,
         extra: {
           allowPublicKeyRetrieval: true,
         },
